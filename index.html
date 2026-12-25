@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Los Vientos Online</title>
+  <link rel="icon" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div id="brand"><span>LOS</span> VIENTOS</div>
+    <div id="mission">
+      <div id="missionTitle">STREET RUN</div>
+      <div id="missionText">Reach the yellow marker</div>
+    </div>
+    <div id="stats">
+      <div class="money">$<span id="cash">2,450</span></div>
+      <div class="wanted" id="wanted"><span>◆</span><span>◆</span><span>◆</span><span>◆</span><span>◆</span></div>
+      <div class="health"><i></i><b id="healthValue">100</b></div>
+    </div>
+  </div>
+
+  <div id="speedometer">
+    <div id="speed">000</div><small>KM/H</div>
+    <div id="gear">D1</div>
+  </div>
+
+  <div id="map"><canvas id="mini"></canvas></div>
+  <div id="pause"><div class="pauseCard"><h1>PAUSED</h1><p>WASD / ARROWS — Drive</p><p>SHIFT — Handbrake</p><p>E — Enter / Exit Car</p><p>M — Map</p><button id="resume">RESUME</button></div></div>
+  <div id="start"><div class="startCard"><h1>LOS <i>VENTOS</i></h1><p>A city of sun, speed & trouble</p><button id="play">PLAY</button></div></div>
+
+  <div id="touch">
+    <div class="steer"><button id="left">◀</button><button id="right">▶</button></div>
+    <div class="pedals"><button id="brake">▼</button><button id="gas">▲</button></div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
